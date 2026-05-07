@@ -1,0 +1,104 @@
+/* Design tokens */
+:root {
+	/* Colors */
+	--bg-primary: #0a0a0f;
+	--bg-secondary: #11111a;
+	--bg-surface: #16161f;
+	--bg-elevated: #1c1c28;
+	--bg-hover: #22222f;
+
+	--border: #2a2a3a;
+	--border-subtle: #1e1e2a;
+
+	--text-primary: #e8e8f0;
+	--text-secondary: #8888a8;
+	--text-muted: #5555_70;
+	--text-dim: #404055;
+
+	--accent: #7c6aff;
+	--accent-hover: #9580ff;
+	--accent-dim: rgba(124, 106, 255, 0.15);
+
+	--green: #22c55e;
+	--green-dim: rgba(34, 197, 94, 0.12);
+	--red: #ef4444;
+	--red-dim: rgba(239, 68, 68, 0.12);
+	--yellow: #f59e0b;
+	--yellow-dim: rgba(245, 158, 11, 0.12);
+
+	/* Severity colors */
+	--severity-1: #555570;
+	--severity-2: #7c7c9a;
+	--severity-3: #f59e0b;
+	--severity-4: #f97316;
+	--severity-5: #ef4444;
+
+	/* Spacing */
+	--sidebar-width: 220px;
+	--header-height: 52px;
+
+	/* Typography */
+	--font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+	--font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+	/* Radius */
+	--radius-sm: 4px;
+	--radius: 8px;
+	--radius-lg: 12px;
+}
+
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+
+html, body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	background: var(--bg-primary);
+	color: var(--text-primary);
+	font-family: var(--font-sans);
+	font-size: 14px;
+	line-height: 1.5;
+	-webkit-font-smoothing: antialiased;
+}
+
+a {
+	color: var(--accent);
+	text-decoration: none;
+}
+
+button {
+	cursor: pointer;
+	font-family: inherit;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+	width: 6px;
+	height: 6px;
+}
+::-webkit-scrollbar-track {
+	background: var(--bg-secondary);
+}
+::-webkit-scrollbar-thumb {
+	background: var(--border);
+	border-radius: 3px;
+}
+
+/* Number formatting — monospace for prices */
+.mono {
+	font-family: var(--font-mono);
+	font-size: 13px;
+}
+
+/* Severity badge colors */
+.severity-1 { color: var(--severity-1); }
+.severity-2 { color: var(--severity-2); }
+.severity-3 { color: var(--severity-3); }
+.severity-4 { color: var(--severity-4); }
+.severity-5 { color: var(--severity-5); }
+
+/* Positive/negative */
+.positive { color: var(--green); }
+.negative { color: var(--red); }

@@ -1,0 +1,12 @@
+{
+	"/(app)": [],
+	"/": [],
+	"/(app)/anomalies": [],
+	"/(auth)/login": [],
+	"/(app)/markets": [],
+	"/(auth)/register": [],
+	"/(app)/settings": [],
+	"/(app)/signals": [],
+	"/(app)/wallets": [],
+	"/(app)/wallets/[address]": []
+}

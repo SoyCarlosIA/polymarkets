@@ -1,0 +1,1 @@
+import{w as t}from"./BXwyh1Yn.js";import{o}from"./D18xTPKA.js";const n=t(new Map),m=t([]),k=t(0);function M(){return o("price_tick",e=>{const a=e.market_id,s=e.price;n.update(i=>{const r=new Map(i);return r.set(a,s),r})})}export{M as i,n as l,m,k as t};

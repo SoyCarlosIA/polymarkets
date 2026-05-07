@@ -1,0 +1,1 @@
+import{w as e}from"./BXwyh1Yn.js";const s={automationMode:!1,maxPositionSize:100,slippageGuardPct:.02};function o(){try{const t=localStorage.getItem("poly_settings");return t?{...s,...JSON.parse(t)}:s}catch{return s}}const a=e(o());a.subscribe(t=>{localStorage.setItem("poly_settings",JSON.stringify(t))});export{a as s};
